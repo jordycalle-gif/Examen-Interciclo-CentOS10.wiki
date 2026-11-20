@@ -1,7 +1,3 @@
-# 00 - Entorno Base
-
-## Documentación técnica de la infraestructura
-
 **Examen práctico de interciclo:** Infraestructura de Servicios de Red en Linux (DNS, HTTPD y Acceso Remoto Seguro).
 
 **Asignatura:** S01  
@@ -39,9 +35,6 @@ El servidor utiliza CentOS Stream 10 como sistema operativo. Esta distribución 
 cat /etc/centos-release
 ```
 
-<img width="1366" height="768" alt="01_CentOS_Stream_10" src="https://github.com/user-attachments/assets/6ef8f79e-453d-42eb-ab4c-6db73e2c3e78" />
-
-
 *Figura 1. Identificación de la distribución CentOS Stream 10 utilizada como servidor.*
 
 ## 1.3. Identificación del servidor
@@ -55,8 +48,8 @@ whoami
 hostname
 hostnamectl --static
 ```
-<img width="1366" height="768" alt="02_Hostname" src="https://github.com/user-attachments/assets/905f7230-fc09-4964-ae8e-4cec2f5200d2" />
 
+<img width="702" height="189" alt="02_Hostname" src="https://github.com/user-attachments/assets/d1efaef0-c044-4e44-93e2-7a66c5f11e1b" />
 
 
 *Figura 2. Verificación del usuario y del hostname asignado al servidor.*
@@ -86,8 +79,7 @@ La comunicación entre ambos equipos permite realizar las pruebas de conectivida
 ```bash
 ip -4 -br addr show enp0s3
 ```
-
-<img width="1366" height="768" alt="03_IP_Servidor" src="https://github.com/user-attachments/assets/6e00b830-d544-4a2e-a79b-16325a3f6ee6" />
+<img width="436" height="173" alt="03_IP_Servidor" src="https://github.com/user-attachments/assets/97336a3a-e885-4c63-80e5-bd53cc6b5b0a" />
 
 
 *Figura 3. Verificación de la dirección IPv4 asignada a la interfaz de red del servidor.*
@@ -159,7 +151,7 @@ Para revisar los datos y fechas de los respaldos:
 sudo stat /root/backups_interciclo/*
 ```
 
-<img width="1366" height="768" alt="06_Respaldos" src="https://github.com/user-attachments/assets/0956e273-22bd-471d-ab8d-0006cd1c9721" />
+<img width="710" height="596" alt="06_Respaldos" src="https://github.com/user-attachments/assets/827bf134-a9a1-439a-baee-befa6c7d0ceb" />
 
 
 *Figura 4. Directorio de respaldos de los archivos de configuración de los servicios.*
@@ -183,8 +175,8 @@ sestatus
 
 El estado esperado y registrado para el servidor es `Enforcing`.
 
+<img width="434" height="359" alt="10_SELinux" src="https://github.com/user-attachments/assets/df8ee372-dceb-4d52-a500-9b9e300d0cb7" />
 
-<img width="1366" height="768" alt="10_SELinux" src="https://github.com/user-attachments/assets/0348f5b9-4fa7-4ec5-9d0e-016f305e1382" />
 
 *Figura 5. Comprobación del estado de SELinux en modo Enforcing.*
 
@@ -204,7 +196,7 @@ sudo firewall-cmd --list-all
 
 La revisión de estas reglas permite identificar los servicios y puertos habilitados para la comunicación con el servidor.
 
-<img width="1366" height="768" alt="11_Firewalld" src="https://github.com/user-attachments/assets/75b9b499-0712-402d-bfea-140f477ac1cf" />
+<img width="701" height="611" alt="11_Firewalld" src="https://github.com/user-attachments/assets/df2ab747-3305-46f5-9a7e-08a4dd5e27e2" />
 
 
 *Figura 6. Verificación del estado de Firewalld, zona activa y reglas de acceso configuradas.*
@@ -224,7 +216,8 @@ ping -n 4 192.168.101.38
 ```
 
 Esta prueba permite verificar la comunicación entre ambos equipos dentro de la red local.
-<img width="1366" height="768" alt="04_Conectividad_LAN" src="https://github.com/user-attachments/assets/06682095-8f1f-4804-879c-6da8e8703f31" />
+
+<img width="496" height="322" alt="04_Conectividad_LAN" src="https://github.com/user-attachments/assets/3e23245a-c172-4995-b7cf-46c6fba35cd9" />
 
 
 *Figura 7. Prueba de conectividad desde Windows hacia el servidor CentOS Stream 10.*
@@ -241,8 +234,8 @@ ping -c 10 8.8.8.8
 
 La prueba envía diez paquetes ICMP al destino externo y permite observar las respuestas recibidas y las estadísticas de transmisión.
 
+<img width="574" height="380" alt="05_Ping_Internet" src="https://github.com/user-attachments/assets/86e1c1c8-94ff-4c2e-b1ef-cc99961d4cb4" />
 
-<img width="1366" height="768" alt="05_Ping_Internet" src="https://github.com/user-attachments/assets/bd963844-15cb-4c6b-bc14-fb61aadea6fa" />
 
 *Figura 8. Comprobación de conectividad hacia Internet mediante el envío de diez paquetes ICMP.*
 
