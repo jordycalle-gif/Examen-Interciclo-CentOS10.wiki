@@ -36,6 +36,8 @@ cat /etc/centos-release
 ```
 
 *Figura 1. Identificación de la distribución CentOS Stream 10 utilizada como servidor.*
+<img width="1366" height="768" alt="01_CentOS_Stream_10" src="https://github.com/user-attachments/assets/9c827112-d825-45f0-9ac5-cd0f15ba09cf" />
+
 
 ## 1.3. Identificación del servidor
 
