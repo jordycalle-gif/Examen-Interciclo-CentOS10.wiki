@@ -1,6 +1,6 @@
 **Institución:** Universidad de Cuenca  
 
-**Asignatura:** `Sist.operativos I (linux) 
+**Asignatura:** Sist.operativos I (linux) 
 
 **Docente:** Ing. Jonnathan Fernando Nivicela Arbito  
 
