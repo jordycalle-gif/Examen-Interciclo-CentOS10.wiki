@@ -1,6 +1,7 @@
-
+**Institución:** Universidad de Cuenca  
+**Asignatura:** `Sist.operativos I (linux) 
+**Docente:** Ing. Jonnathan Fernando Nivicela Arbito  
 **Estudiante:** Jordy Rolando Calle Calderón  
-**Asignatura:** S01 — Infraestructura de Servicios de Red  
 **Modalidad:** Individual  
 **Entorno:** CentOS Stream 10 (`srv-calle` — `192.168.101.38`) | Dominio `calle.lab`  
 
