@@ -181,7 +181,7 @@ La configuración final de la zona `public` mantiene los siguientes servicios y 
 | SSH estándar (servicio 22) | Retirado del firewall |
 | Cockpit | Retirado del firewall |
 
-<img width="1366" height="768" alt="09_SSH_Personalizado09" src="https://github.com/user-attachments/assets/b66bef9b-5ad8-429e-9357-618be4d3fb29" />
+<img width="710" height="588" alt="09_SSH_Personalizado09" src="https://github.com/user-attachments/assets/71d06dac-95a3-4732-bdca-70be32be987d" />
 
 
 *Figura 1. Verificación del puerto personalizado SSH, escucha del servicio, reglas de Firewalld y asignación del puerto en SELinux.*
